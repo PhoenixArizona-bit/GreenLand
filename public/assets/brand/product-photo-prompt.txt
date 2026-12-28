@@ -1,0 +1,16 @@
+ROCKET BASKET — PRODUCT PHOTO GENERATION PROMPT
+
+Create a photorealistic ecommerce catalogue photograph of: [PRODUCT NAME, VARIANT, SIZE].
+
+One product only, centered, full object visible, photographed at a natural three-quarter angle on a seamless warm ivory / very pale cream studio background (#FFF9EC). Soft diffused daylight from upper left, subtle realistic contact shadow, accurate natural colour and texture, clean commercial grocery catalogue photography, premium but believable Pakistani supermarket product listing, crisp focus, high detail, square 1:1 composition, consistent camera distance and lighting across the entire catalogue.
+
+Packaging must be generic and plausible unless an exact brand/product reference image is supplied. Do not invent readable labels, logos, prices, badges, extra props, hands, people, decorative shapes, gradients, borders, watermarks or text overlays. Do not crop the product. Keep generous breathing room around the item. The image should look like a real studio product photo, not an illustration, 3D render, poster or lifestyle scene.
+
+CONSISTENCY RULE: Generate every SKU separately using the same background, camera angle, lighting, crop scale and shadow softness. Save as WebP or JPEG, 1200×1200. Use filenames matching product slugs, e.g. fresh-milk-1l.webp.
+
+Suggested catalogue batches:
+Produce: tomatoes, onions, potatoes, cucumber, lemons, bananas, apples, oranges, coriander, green chilies.
+Dairy & eggs: milk 1L, yogurt 500g, butter 200g, eggs dozen, cheese slices.
+Bakery: white bread loaf, whole wheat bread, buns, rusks.
+Pantry: basmati rice 1kg, wheat flour 5kg, sugar 1kg, cooking oil 1L, tea 190g, lentils 1kg.
+Household: dishwashing liquid, laundry detergent, tissue box, toilet roll pack.
